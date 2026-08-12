@@ -1,0 +1,96 @@
+// ============================================================
+// Route Constants
+// ============================================================
+
+export const ROUTES = {
+  LOGIN: '/login',
+  
+  // Wholesale
+  WHOLESALE: {
+    DASHBOARD: '/wholesale/dashboard',
+    ORDERS: '/wholesale/orders',
+    ORDER_DETAIL: '/wholesale/orders/:id',
+    PURCHASES: '/wholesale/purchases',
+    PURCHASE_DETAIL: '/wholesale/purchases/:id',
+    CREATE_PURCHASE: '/wholesale/purchases/create',
+    SALES: '/wholesale/sales',
+    SALE_DETAIL: '/wholesale/sales/:id',
+    CREATE_SALE: '/wholesale/sales/create',
+    INVENTORY: '/wholesale/inventory',
+    PRODUCT_DETAIL: '/wholesale/inventory/:id',
+    BATCH_MANAGEMENT: '/wholesale/batch-management',
+    EXPIRY_MANAGEMENT: '/wholesale/expiry-management',
+    RETAILERS: '/wholesale/retailers',
+    RETAILER_DETAIL: '/wholesale/retailers/:id',
+    MANUFACTURERS: '/wholesale/manufacturers',
+    SUPER_DISTRIBUTORS: '/wholesale/super-distributors',
+    SALESMEN: '/wholesale/salesmen',
+    SALESMAN_DETAIL: '/wholesale/salesmen/:id',
+    DELIVERIES: '/wholesale/deliveries',
+    DELIVERY_DETAIL: '/wholesale/deliveries/:id',
+    GPS_TRACKING: '/wholesale/gps-tracking',
+    PAYMENTS: '/wholesale/payments',
+    INVOICES: '/wholesale/invoices',
+    INVOICE_DETAIL: '/wholesale/invoices/:id',
+    REPORTS: '/wholesale/reports',
+    NOTIFICATIONS: '/wholesale/notifications',
+    USERS: '/wholesale/users',
+    ROLES: '/wholesale/roles',
+    SETTINGS: '/wholesale/settings',
+  },
+
+  // Retail
+  RETAIL: {
+    DASHBOARD: '/retail/dashboard',
+    ORDERS: '/retail/orders',
+    ORDER_DETAIL: '/retail/orders/:id',
+    PURCHASES: '/retail/purchases',
+    PURCHASE_DETAIL: '/retail/purchases/:id',
+    CREATE_PURCHASE: '/retail/purchases/create',
+    INVENTORY: '/retail/inventory',
+    BATCH_MANAGEMENT: '/retail/batch-management',
+    EXPIRY_MANAGEMENT: '/retail/expiry-management',
+    CUSTOMERS: '/retail/customers',
+    CUSTOMER_DETAIL: '/retail/customers/:id',
+    SALES: '/retail/sales',
+    CREATE_SALE: '/retail/sales/create',
+    INVOICES: '/retail/invoices',
+    PAYMENTS: '/retail/payments',
+    PRESCRIPTIONS: '/retail/prescriptions',
+    DELIVERIES: '/retail/deliveries',
+    GPS_TRACKING: '/retail/gps-tracking',
+    REPORTS: '/retail/reports',
+    NOTIFICATIONS: '/retail/notifications',
+    PROFILE: '/retail/profile',
+    SETTINGS: '/retail/settings',
+  },
+
+  // Salesman
+  SALESMAN: {
+    DASHBOARD: '/salesman/dashboard',
+    RETAILERS: '/salesman/retailers',
+    RETAILER_VISIT: '/salesman/retailers/:id',
+    NEW_ORDER: '/salesman/new-order',
+    ORDER_SUMMARY: '/salesman/order-summary',
+    ORDERS: '/salesman/orders',
+    ORDER_DETAIL: '/salesman/orders/:id',
+    MAP: '/salesman/map',
+    PROFILE: '/salesman/profile',
+  },
+
+  // Customer
+  CUSTOMER: {
+    HOME: '/customer/home',
+    SEARCH: '/customer/search',
+    MEDICINE_DETAIL: '/customer/medicine/:id',
+    STORES: '/customer/stores',
+    STORE_DETAIL: '/customer/stores/:id',
+    CART: '/customer/cart',
+    CHECKOUT: '/customer/checkout',
+    ORDERS: '/customer/orders',
+    ORDER_DETAIL: '/customer/orders/:id',
+    PRESCRIPTIONS: '/customer/prescriptions',
+    MAP: '/customer/map',
+    PROFILE: '/customer/profile',
+  },
+} as const;
